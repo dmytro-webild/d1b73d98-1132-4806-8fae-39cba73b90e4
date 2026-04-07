@@ -59,53 +59,53 @@ export default function LandingPage() {
       description="Expert Guidance. Exclusive Access. Your Trusted Partner in Premium Real Estate."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=1",
           imageAlt: "Luxury High-rise Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=1",
           imageAlt: "Modern Villa Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=2",
           imageAlt: "Luxury High-rise Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=2",
           imageAlt: "Modern Villa Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=3",
           imageAlt: "Luxury High-rise Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=3",
           imageAlt: "Modern Villa Pune",
         },
       ]}
       rightCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=4",
           imageAlt: "Modern Villa Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=4",
           imageAlt: "Luxury High-rise Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=5",
           imageAlt: "Modern Villa Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=5",
           imageAlt: "Luxury High-rise Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=6",
           imageAlt: "Modern Villa Pune",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=6",
           imageAlt: "Luxury High-rise Pune",
         },
       ]}
@@ -210,7 +210,7 @@ export default function LandingPage() {
               imageAlt: "Kabir Shaikh",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=7",
           imageAlt: "luxury high rise pune india exterior",
         },
       ]}
