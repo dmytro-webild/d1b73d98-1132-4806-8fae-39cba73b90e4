@@ -30,21 +30,13 @@ export default function LandingPage() {
       <NavbarLayoutFloatingOverlay
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "Services",
-          id: "services",
-        },
+          name: "Services",          id: "services"},
         {
-          name: "Expertise",
-          id: "expertise",
-        },
+          name: "Expertise",          id: "expertise"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Property Market India"
     />
@@ -53,112 +45,65 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroSplitDoubleCarousel
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       title="Redefining Luxury Living in Pune."
       description="Expert Guidance. Exclusive Access. Your Trusted Partner in Premium Real Estate."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=1",
-          imageAlt: "Luxury High-rise Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",          imageAlt: "Luxury High-rise Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=1",
-          imageAlt: "Modern Villa Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",          imageAlt: "Modern Villa Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=2",
-          imageAlt: "Luxury High-rise Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",          imageAlt: "Luxury High-rise Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=2",
-          imageAlt: "Modern Villa Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",          imageAlt: "Modern Villa Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=3",
-          imageAlt: "Luxury High-rise Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",          imageAlt: "Luxury High-rise Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=3",
-          imageAlt: "Modern Villa Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",          imageAlt: "Modern Villa Pune"},
       ]}
       rightCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=4",
-          imageAlt: "Modern Villa Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",          imageAlt: "Modern Villa Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=4",
-          imageAlt: "Luxury High-rise Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",          imageAlt: "Luxury High-rise Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=5",
-          imageAlt: "Modern Villa Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",          imageAlt: "Modern Villa Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=5",
-          imageAlt: "Luxury High-rise Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",          imageAlt: "Luxury High-rise Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg?_wi=6",
-          imageAlt: "Modern Villa Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-spacious-room-with-large-panoramic-window_7502-7289.jpg",          imageAlt: "Modern Villa Pune"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=6",
-          imageAlt: "Luxury High-rise Pune",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg",          imageAlt: "Luxury High-rise Pune"},
       ]}
       buttons={[
         {
-          text: "Book a Private Consultation",
-          href: "#contact",
-        },
+          text: "Book a Private Consultation",          href: "#contact"},
       ]}
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",
-          alt: "Client 1",
-        },
+          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",          alt: "Client 1"},
         {
-          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",
-          alt: "Client 2",
-        },
+          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",          alt: "Client 2"},
         {
-          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",
-          alt: "Client 3",
-        },
+          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",          alt: "Client 3"},
         {
-          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",
-          alt: "Client 4",
-        },
+          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",          alt: "Client 4"},
         {
-          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",
-          alt: "Client 5",
-        },
+          src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",          alt: "Client 5"},
       ]}
       avatarText="Trusted by 135+ families"
       marqueeItems={[
         {
-          type: "text",
-          text: "Salunkhe Vihar Specialist",
-        },
+          type: "text",          text: "Salunkhe Vihar Specialist"},
         {
-          type: "text",
-          text: "Luxury Concierge Service",
-        },
+          type: "text",          text: "Luxury Concierge Service"},
         {
-          type: "text",
-          text: "Strategic Investments",
-        },
+          type: "text",          text: "Strategic Investments"},
         {
-          type: "text",
-          text: "First-Time Buyer Experts",
-        },
+          type: "text",          text: "First-Time Buyer Experts"},
         {
-          type: "text",
-          text: "NIBM Real Estate",
-        },
+          type: "text",          text: "NIBM Real Estate"},
       ]}
     />
   </div>
@@ -168,14 +113,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Supportive till the end",
-        "Right home for the right price",
-        "One-stop shop for real estate",
-        "Excellent guidance",
-        "Premium service",
-        "Expert local knowledge",
-        "Highly recommended",
-      ]}
+        "Supportive till the end",        "Right home for the right price",        "One-stop shop for real estate",        "Excellent guidance",        "Premium service",        "Expert local knowledge",        "Highly recommended"]}
       title="Trusted by Hundreds"
       description="Join 135+ satisfied clients who rate us 5.0 stars for our seamless concierge service."
     />
@@ -186,32 +124,21 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="The Heart of Pune Real Estate"
       description={[
-        "With deep-rooted expertise in Salunkhe Vihar, NIBM, and South Pune, we provide unmatched local insights.",
-        "Our concierge-style service ensures every transaction is discreet, professional, and tailored to your specific requirements.",
-      ]}
+        "With deep-rooted expertise in Salunkhe Vihar, NIBM, and South Pune, we provide unmatched local insights.",        "Our concierge-style service ensures every transaction is discreet, professional, and tailored to your specific requirements."]}
     />
   </div>
 
   <div id="expert" data-section="expert">
       <TeamCardEleven
+      animationType="slide-up"
       textboxLayout="split"
       useInvertedBackground={false}
       groups={[
         {
-          id: "leadership",
-          groupTitle: "Founder",
-          members: [
+          id: "leadership",          groupTitle: "Founder",          members: [
             {
-              id: "kabir",
-              title: "Kabir Shaikh",
-              subtitle: "Principal Consultant",
-              detail: "Kabir brings over a decade of luxury market expertise, specializing in tailor-made strategies for high-net-worth clients.",
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",
-              imageAlt: "Kabir Shaikh",
-            },
+              id: "kabir",              title: "Kabir Shaikh",              subtitle: "Principal Consultant",              detail: "Kabir brings over a decade of luxury market expertise, specializing in tailor-made strategies for high-net-worth clients.",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-holding-document_23-2149445754.jpg",              imageAlt: "Kabir Shaikh"},
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/high-apartment-buildings-with-modern-design_1268-15586.jpg?_wi=7",
-          imageAlt: "luxury high rise pune india exterior",
         },
       ]}
       title="Meet the Expert"
@@ -227,23 +154,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "Residential Sales",
-          description: "From high-rise luxury to modern villas, we curate the finest residential properties in Pune.",
-          imageSrc: "http://img.b2bpic.net/free-photo/sensual-people-dancing-home_23-2147736741.jpg",
-          imageAlt: "Residential Sales",
-        },
+          title: "Residential Sales",          description: "From high-rise luxury to modern villas, we curate the finest residential properties in Pune.",          imageSrc: "http://img.b2bpic.net/free-photo/sensual-people-dancing-home_23-2147736741.jpg",          imageAlt: "Residential Sales"},
         {
-          title: "Investment Consulting",
-          description: "Strategic asset advice tailored for growth and portfolio management in Pune's booming market.",
-          imageSrc: "http://img.b2bpic.net/free-photo/complex-aerial-view-cityscape_23-2148975285.jpg",
-          imageAlt: "Investment Consulting",
-        },
+          title: "Investment Consulting",          description: "Strategic asset advice tailored for growth and portfolio management in Pune's booming market.",          imageSrc: "http://img.b2bpic.net/free-photo/complex-aerial-view-cityscape_23-2148975285.jpg",          imageAlt: "Investment Consulting"},
         {
-          title: "First-Time Home Buyers",
-          description: "Kabir Shaikh’s personalized approach ensures first-time buyers feel confident, educated, and supported.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-couple-bought-new-house-holding-keys-new-home-moving-packing-boxes-relocating-focus-keys_197531-1630.jpg",
-          imageAlt: "First-Time Home Buyers",
-        },
+          title: "First-Time Home Buyers",          description: "Kabir Shaikh’s personalized approach ensures first-time buyers feel confident, educated, and supported.",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-couple-bought-new-house-holding-keys-new-home-moving-packing-boxes-relocating-focus-keys_197531-1630.jpg",          imageAlt: "First-Time Home Buyers"},
       ]}
       title="Premium Consultancy Services"
       description="Professional, concierge-level support for every step of your real estate journey."
@@ -254,14 +169,11 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={false}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       text="Address: Shop #3, Sunshree-E Society, NIBM Post Office Rd, Pune. Call or WhatsApp: +91 77678 88881"
       buttons={[
         {
-          text: "WhatsApp Us Now",
-          href: "https://wa.me/917767888881",
-        },
+          text: "WhatsApp Us Now",          href: "https://wa.me/917767888881"},
       ]}
     />
   </div>
@@ -270,13 +182,9 @@ export default function LandingPage() {
       <FooterLogoReveal
       logoText="Property Market India"
       leftLink={{
-        text: "© 2024 Property Market India",
-        href: "#",
-      }}
+        text: "© 2024 Property Market India",        href: "#"}}
       rightLink={{
-        text: "Privacy Policy",
-        href: "#",
-      }}
+        text: "Privacy Policy",        href: "#"}}
     />
   </div>
       </ReactLenis>
